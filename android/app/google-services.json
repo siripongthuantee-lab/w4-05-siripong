@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714693648755",
+    "project_id": "w4-sit22-9d7d6",
+    "storage_bucket": "w4-sit22-9d7d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714693648755:android:25c37df92eda498bef6506",
+        "android_client_info": {
+          "package_name": "com.example.w4_05_siripong"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAu-otZIihHpkqO5CO_SXSmceCBenTWNFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
